@@ -53,3 +53,21 @@ my_memoryview = memoryview(bytes(5))
 
 # None Type:	NoneType
 my_none = None
+if my_none is None: 
+  print('None is ok')
+  print(my_none)
+
+
+my_str = "hello"
+if my_str is not None: 
+  print('This is not None')
+
+if bool(my_none): # false 
+  print('hello')
+
+
+# A function without a return statement returns None:
+def myfunc(): 
+  print('hllow')
+x = myfunc()
+print('myfunc ', x) # None
